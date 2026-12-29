@@ -1,11 +1,11 @@
 {
-  "updatedAt": 1798507666245,
+  "updatedAt": 1798507846261,
   "data": [
     {
       "symbol": "BTC",
       "name": "비트코인",
       "upbitPrice": 65986000,
-      "bithumbPrice": 65968000
+      "bithumbPrice": 65995000
     },
     {
       "symbol": "XAUT",
@@ -23,7 +23,7 @@
       "symbol": "ETH",
       "name": "이더리움",
       "upbitPrice": 2119000,
-      "bithumbPrice": 2121000
+      "bithumbPrice": 2120000
     },
     {
       "symbol": "YFI",
@@ -40,14 +40,14 @@
     {
       "symbol": "BCH",
       "name": "비트코인캐시",
-      "upbitPrice": 250300,
-      "bithumbPrice": 250400
+      "upbitPrice": 250700,
+      "bithumbPrice": 250700
     },
     {
       "symbol": "TAO",
       "name": "비트텐서",
-      "upbitPrice": 239300,
-      "bithumbPrice": 238100
+      "upbitPrice": 239600,
+      "bithumbPrice": 238000
     },
     {
       "symbol": "QNT",
@@ -59,13 +59,13 @@
       "symbol": "AAVE",
       "name": "에이브",
       "upbitPrice": 131200,
-      "bithumbPrice": 130100
+      "bithumbPrice": 129800
     },
     {
       "symbol": "HYPE",
       "name": "하이퍼리퀴드",
-      "upbitPrice": 93300,
-      "bithumbPrice": 92550
+      "upbitPrice": 93200,
+      "bithumbPrice": 92300
     },
     {
       "symbol": "GNO",
@@ -77,19 +77,19 @@
       "symbol": "SOL",
       "name": "솔라나",
       "upbitPrice": 80750,
-      "bithumbPrice": 80750
+      "bithumbPrice": 80700
     },
     {
       "symbol": "VVV",
       "name": "베니스토큰",
-      "upbitPrice": 50000,
-      "bithumbPrice": 49570
+      "upbitPrice": 50100,
+      "bithumbPrice": 49610
     },
     {
       "symbol": "BSV",
       "name": "비트코인에스브이",
       "upbitPrice": 18650,
-      "bithumbPrice": 18730
+      "bithumbPrice": 18590
     },
     {
       "symbol": "TRB",
@@ -106,14 +106,14 @@
     {
       "symbol": "LINK",
       "name": "체인링크",
-      "upbitPrice": 10200,
+      "upbitPrice": 10190,
       "bithumbPrice": 10210
     },
     {
       "symbol": "NMR",
       "name": "뉴메레르",
       "upbitPrice": 9515,
-      "bithumbPrice": 9410
+      "bithumbPrice": 9540
     },
     {
       "symbol": "GMX",
@@ -130,49 +130,49 @@
     {
       "symbol": "INJ",
       "name": "인젝티브",
-      "upbitPrice": 6695,
-      "bithumbPrice": 6700
+      "upbitPrice": 6700,
+      "bithumbPrice": 6710
     },
     {
       "symbol": "ETC",
       "name": "이더리움클래식",
-      "upbitPrice": 6340,
-      "bithumbPrice": 6345
+      "upbitPrice": 6350,
+      "bithumbPrice": 6350
     },
     {
       "symbol": "UNI",
       "name": "유니스왑",
       "upbitPrice": 6295,
-      "bithumbPrice": 6230
+      "bithumbPrice": 6225
     },
     {
       "symbol": "PIEVERSE",
       "name": "파이버스",
-      "upbitPrice": 6245,
-      "bithumbPrice": 6170
+      "upbitPrice": 6255,
+      "bithumbPrice": 6185
     },
     {
       "symbol": "PROM",
       "name": "프롬",
-      "upbitPrice": 5725,
+      "upbitPrice": 5730,
       "bithumbPrice": 5695
     },
     {
       "symbol": "ENS",
       "name": "이더리움네임서비스",
       "upbitPrice": 3760,
-      "bithumbPrice": 3758
+      "bithumbPrice": 3769
     },
     {
       "symbol": "META2",
       "name": "메타다오",
-      "upbitPrice": 3634,
-      "bithumbPrice": 3584
+      "upbitPrice": 3645,
+      "bithumbPrice": 3595
     },
     {
       "symbol": "LIT",
       "name": "라이터",
-      "upbitPrice": 3380,
+      "upbitPrice": 3377,
       "bithumbPrice": 3353
     },
     {
@@ -190,8 +190,8 @@
     {
       "symbol": "NEAR",
       "name": "니어프로토콜",
-      "upbitPrice": 2974,
-      "bithumbPrice": 2976
+      "upbitPrice": 2969,
+      "bithumbPrice": 2971
     },
     {
       "symbol": "AR",
@@ -208,7 +208,7 @@
     {
       "symbol": "AUCTION",
       "name": "바운스토큰",
-      "upbitPrice": 2660,
+      "upbitPrice": 2661,
       "bithumbPrice": 2656
     },
     {
@@ -239,7 +239,7 @@
       "symbol": "ICP",
       "name": "인터넷컴퓨터",
       "upbitPrice": 1896,
-      "bithumbPrice": 1876
+      "bithumbPrice": 1878
     },
     {
       "symbol": "NEO",
@@ -250,8 +250,14 @@
     {
       "symbol": "RAY",
       "name": "레이디움",
-      "upbitPrice": 1745,
+      "upbitPrice": 1740,
       "bithumbPrice": 1735
+    },
+    {
+      "symbol": "MAGMA",
+      "name": "MAGMA",
+      "upbitPrice": null,
+      "bithumbPrice": 1451
     },
     {
       "symbol": "EURC",
@@ -260,16 +266,10 @@
       "bithumbPrice": 1443
     },
     {
-      "symbol": "MAGMA",
-      "name": "MAGMA",
-      "upbitPrice": null,
-      "bithumbPrice": 1429
-    },
-    {
       "symbol": "PENDLE",
       "name": "펜들",
-      "upbitPrice": 1402,
-      "bithumbPrice": 1389
+      "upbitPrice": 1394,
+      "bithumbPrice": 1396
     },
     {
       "symbol": "ORCA",
@@ -290,16 +290,16 @@
       "bithumbPrice": 1351
     },
     {
-      "symbol": "RLUSD",
-      "name": "리플유에스디",
-      "upbitPrice": 1348,
-      "bithumbPrice": 1350
-    },
-    {
       "symbol": "USDC",
       "name": "유에스디코인",
       "upbitPrice": 1348,
       "bithumbPrice": 1347
+    },
+    {
+      "symbol": "RLUSD",
+      "name": "리플유에스디",
+      "upbitPrice": 1347,
+      "bithumbPrice": 1350
     },
     {
       "symbol": "USDG",
@@ -311,7 +311,7 @@
       "symbol": "USDT",
       "name": "테더",
       "upbitPrice": 1345,
-      "bithumbPrice": 1347
+      "bithumbPrice": 1346
     },
     {
       "symbol": "USDS",
@@ -334,7 +334,7 @@
     {
       "symbol": "RENDER",
       "name": "렌더토큰",
-      "upbitPrice": 1336,
+      "upbitPrice": 1338,
       "bithumbPrice": 1326
     },
     {
@@ -359,18 +359,18 @@
       "symbol": "DEXE",
       "name": "DEXE",
       "upbitPrice": null,
-      "bithumbPrice": 1092
+      "bithumbPrice": 1089
     },
     {
       "symbol": "TRUMP",
       "name": "오피셜트럼프",
-      "upbitPrice": 1041,
-      "bithumbPrice": 1031
+      "upbitPrice": 1040,
+      "bithumbPrice": 1030
     },
     {
       "symbol": "XRP",
       "name": "엑스알피(리플)",
-      "upbitPrice": 1038,
+      "upbitPrice": 1037,
       "bithumbPrice": 1039
     },
     {
@@ -389,19 +389,19 @@
       "symbol": "EUL",
       "name": "오일러",
       "upbitPrice": 910,
-      "bithumbPrice": 901
+      "bithumbPrice": 904
+    },
+    {
+      "symbol": "BTW",
+      "name": "BTW",
+      "upbitPrice": null,
+      "bithumbPrice": 886
     },
     {
       "symbol": "LPT",
       "name": "라이브피어",
       "upbitPrice": 880,
       "bithumbPrice": 870
-    },
-    {
-      "symbol": "BTW",
-      "name": "BTW",
-      "upbitPrice": null,
-      "bithumbPrice": 871
     },
     {
       "symbol": "VANA",
@@ -418,32 +418,32 @@
     {
       "symbol": "ZRO",
       "name": "레이어제로",
-      "upbitPrice": 759,
+      "upbitPrice": 758,
       "bithumbPrice": 756
     },
     {
       "symbol": "SUI",
       "name": "수이",
-      "upbitPrice": 748,
-      "bithumbPrice": 750
+      "upbitPrice": 749,
+      "bithumbPrice": 749
     },
     {
       "symbol": "QTUM",
       "name": "퀀텀",
-      "upbitPrice": 741,
+      "upbitPrice": 742,
       "bithumbPrice": 743
     },
     {
       "symbol": "AXS",
       "name": "엑시인피니티",
       "upbitPrice": 707,
-      "bithumbPrice": 705
+      "bithumbPrice": 707
     },
     {
       "symbol": "DOT",
       "name": "폴카닷",
       "upbitPrice": 697,
-      "bithumbPrice": 697
+      "bithumbPrice": 698
     },
     {
       "symbol": "NEXO",
@@ -455,13 +455,13 @@
       "symbol": "FRAX",
       "name": "FRAX",
       "upbitPrice": null,
-      "bithumbPrice": 615
+      "bithumbPrice": 600
     },
     {
       "symbol": "FIL",
       "name": "파일코인",
       "upbitPrice": 571,
-      "bithumbPrice": 567
+      "bithumbPrice": 570
     },
     {
       "symbol": "DEBIT",
@@ -472,8 +472,8 @@
     {
       "symbol": "POD",
       "name": "돌핀",
-      "upbitPrice": 568,
-      "bithumbPrice": 551
+      "upbitPrice": 561,
+      "bithumbPrice": 541
     },
     {
       "symbol": "AERO",
@@ -491,12 +491,12 @@
       "symbol": "AKT",
       "name": "아카시네트워크",
       "upbitPrice": 470,
-      "bithumbPrice": 469
+      "bithumbPrice": 468
     },
     {
       "symbol": "ETHFI",
       "name": "이더파이",
-      "upbitPrice": 448,
+      "upbitPrice": 451,
       "bithumbPrice": 445
     },
     {
@@ -521,7 +521,7 @@
       "symbol": "VIRTUAL",
       "name": "버추얼프로토콜",
       "upbitPrice": 417,
-      "bithumbPrice": 416
+      "bithumbPrice": 417
     },
     {
       "symbol": "BR",
@@ -538,7 +538,7 @@
     {
       "symbol": "TRX",
       "name": "트론",
-      "upbitPrice": 383,
+      "upbitPrice": 384,
       "bithumbPrice": 383
     },
     {
@@ -557,12 +557,12 @@
       "symbol": "ICNT",
       "name": "ICNT",
       "upbitPrice": null,
-      "bithumbPrice": 364
+      "bithumbPrice": 365
     },
     {
       "symbol": "WLD",
       "name": "월드코인",
-      "upbitPrice": 333,
+      "upbitPrice": 334,
       "bithumbPrice": 334
     },
     {
@@ -574,8 +574,8 @@
     {
       "symbol": "TRAC",
       "name": "오리진트레일",
-      "upbitPrice": 306,
-      "bithumbPrice": 303
+      "upbitPrice": 305,
+      "bithumbPrice": 300
     },
     {
       "symbol": "LDO",
@@ -599,7 +599,7 @@
       "symbol": "ARX",
       "name": "아르키움",
       "upbitPrice": 270,
-      "bithumbPrice": 269
+      "bithumbPrice": 268
     },
     {
       "symbol": "UMA",
@@ -647,7 +647,7 @@
       "symbol": "SOON",
       "name": "쑨",
       "upbitPrice": 244,
-      "bithumbPrice": 242
+      "bithumbPrice": 243
     },
     {
       "symbol": "XTZ",
@@ -671,7 +671,7 @@
       "symbol": "JTO",
       "name": "지토",
       "upbitPrice": 232,
-      "bithumbPrice": 228
+      "bithumbPrice": 231
     },
     {
       "symbol": "JST",
@@ -725,7 +725,7 @@
       "symbol": "O",
       "name": "오원익스체인지",
       "upbitPrice": 210,
-      "bithumbPrice": 210
+      "bithumbPrice": 211
     },
     {
       "symbol": "SOMI",
@@ -734,27 +734,27 @@
       "bithumbPrice": 208
     },
     {
+      "symbol": "DIA",
+      "name": "디아",
+      "upbitPrice": 203,
+      "bithumbPrice": null
+    },
+    {
       "symbol": "CT",
       "name": "콘크리트",
       "upbitPrice": 203,
       "bithumbPrice": 203
     },
     {
-      "symbol": "DIA",
-      "name": "디아",
-      "upbitPrice": 202,
-      "bithumbPrice": null
-    },
-    {
       "symbol": "ONDO",
       "name": "온도파이낸스",
-      "upbitPrice": 200,
-      "bithumbPrice": 200
+      "upbitPrice": 201,
+      "bithumbPrice": 201
     },
     {
       "symbol": "CYBER",
       "name": "사이버",
-      "upbitPrice": 200,
+      "upbitPrice": 201,
       "bithumbPrice": 201
     },
     {
@@ -767,7 +767,7 @@
       "symbol": "CARDS",
       "name": "콜렉터크립트",
       "upbitPrice": 191,
-      "bithumbPrice": 188
+      "bithumbPrice": 191
     },
     {
       "symbol": "DNA",
@@ -779,7 +779,7 @@
       "symbol": "MMT",
       "name": "모멘텀",
       "upbitPrice": 187,
-      "bithumbPrice": 185
+      "bithumbPrice": 186
     },
     {
       "symbol": "CBK",
@@ -803,7 +803,7 @@
       "symbol": "CRV",
       "name": "커브",
       "upbitPrice": 174,
-      "bithumbPrice": 174
+      "bithumbPrice": 176
     },
     {
       "symbol": "ARK",
@@ -833,7 +833,7 @@
       "symbol": "ADA",
       "name": "에이다",
       "upbitPrice": 166,
-      "bithumbPrice": 167
+      "bithumbPrice": 166
     },
     {
       "symbol": "GRVT",
@@ -862,20 +862,14 @@
     {
       "symbol": "XLM",
       "name": "스텔라루멘",
-      "upbitPrice": 150,
+      "upbitPrice": 151,
       "bithumbPrice": 151
     },
     {
       "symbol": "COW",
       "name": "카우프로토콜",
-      "upbitPrice": 149,
+      "upbitPrice": 147,
       "bithumbPrice": 146
-    },
-    {
-      "symbol": "USELESS",
-      "name": "USELESS",
-      "upbitPrice": null,
-      "bithumbPrice": 148
     },
     {
       "symbol": "WIF",
@@ -884,10 +878,16 @@
       "bithumbPrice": 146
     },
     {
+      "symbol": "USELESS",
+      "name": "USELESS",
+      "upbitPrice": null,
+      "bithumbPrice": 147
+    },
+    {
       "symbol": "ALGO",
       "name": "알고랜드",
-      "upbitPrice": 146,
-      "bithumbPrice": 145
+      "upbitPrice": 145,
+      "bithumbPrice": 146
     },
     {
       "symbol": "KAITO",
@@ -914,15 +914,15 @@
       "bithumbPrice": 133
     },
     {
-      "symbol": "NXPC",
-      "name": "넥스페이스",
+      "symbol": "ARB",
+      "name": "아비트럼",
       "upbitPrice": 134,
       "bithumbPrice": 133
     },
     {
-      "symbol": "ARB",
-      "name": "아비트럼",
-      "upbitPrice": 133,
+      "symbol": "NXPC",
+      "name": "넥스페이스",
+      "upbitPrice": 134,
       "bithumbPrice": 133
     },
     {
@@ -934,8 +934,8 @@
     {
       "symbol": "TRUST",
       "name": "인튜이션",
-      "upbitPrice": 129,
-      "bithumbPrice": 126
+      "upbitPrice": 128,
+      "bithumbPrice": 128
     },
     {
       "symbol": "BARD",
@@ -953,7 +953,7 @@
       "symbol": "GTC",
       "name": "깃코인",
       "upbitPrice": 125,
-      "bithumbPrice": 124
+      "bithumbPrice": 123
     },
     {
       "symbol": "SUPER",
@@ -976,14 +976,14 @@
     {
       "symbol": "CC",
       "name": "캔톤",
-      "upbitPrice": 116,
-      "bithumbPrice": 119
+      "upbitPrice": 117,
+      "bithumbPrice": 120
     },
     {
       "symbol": "0G",
       "name": "제로지",
       "upbitPrice": 110,
-      "bithumbPrice": 99.07
+      "bithumbPrice": 99.56
     },
     {
       "symbol": "KNC",
@@ -998,16 +998,16 @@
       "bithumbPrice": 109
     },
     {
-      "symbol": "ALICE",
-      "name": "ALICE",
+      "symbol": "BEL",
+      "name": "BEL",
       "upbitPrice": null,
       "bithumbPrice": 108
     },
     {
-      "symbol": "BEL",
-      "name": "BEL",
+      "symbol": "ALICE",
+      "name": "ALICE",
       "upbitPrice": null,
-      "bithumbPrice": 107
+      "bithumbPrice": 108
     },
     {
       "symbol": "VERONA",
@@ -1018,14 +1018,14 @@
     {
       "symbol": "RED",
       "name": "레드스톤",
-      "upbitPrice": 105,
+      "upbitPrice": 106,
       "bithumbPrice": 104
     },
     {
       "symbol": "AXIS",
       "name": "액시스로보틱스",
       "upbitPrice": 104,
-      "bithumbPrice": 104
+      "bithumbPrice": 105
     },
     {
       "symbol": "ACU",
@@ -1060,7 +1060,7 @@
     {
       "symbol": "SYRUP",
       "name": "메이플파이낸스",
-      "upbitPrice": 93.1,
+      "upbitPrice": 93.3,
       "bithumbPrice": 93.3
     },
     {
@@ -1094,28 +1094,28 @@
       "bithumbPrice": 89.85
     },
     {
+      "symbol": "PUNDIX",
+      "name": "펀디엑스",
+      "upbitPrice": 89.6,
+      "bithumbPrice": 88.81
+    },
+    {
       "symbol": "BERA",
       "name": "베라체인",
-      "upbitPrice": 88.9,
-      "bithumbPrice": 88.86
+      "upbitPrice": 89,
+      "bithumbPrice": 88.78
     },
     {
       "symbol": "CTC",
       "name": "크레딧코인",
-      "upbitPrice": 88.8,
+      "upbitPrice": 88.9,
       "bithumbPrice": 84.42
-    },
-    {
-      "symbol": "PUNDIX",
-      "name": "펀디엑스",
-      "upbitPrice": 88.7,
-      "bithumbPrice": 88.4
     },
     {
       "symbol": "KITE",
       "name": "카이트",
-      "upbitPrice": 87.6,
-      "bithumbPrice": 87.54
+      "upbitPrice": 87.4,
+      "bithumbPrice": 87.52
     },
     {
       "symbol": "CTK",
@@ -1132,8 +1132,8 @@
     {
       "symbol": "HUNT",
       "name": "헌트",
-      "upbitPrice": 85.6,
-      "bithumbPrice": 84.66
+      "upbitPrice": 86.4,
+      "bithumbPrice": 85.31
     },
     {
       "symbol": "ZRX",
@@ -1150,14 +1150,14 @@
     {
       "symbol": "CFG",
       "name": "센트리퓨즈",
-      "upbitPrice": 82.8,
+      "upbitPrice": 82.9,
       "bithumbPrice": 81.76
     },
     {
       "symbol": "BREV",
       "name": "브레비스",
-      "upbitPrice": 82.5,
-      "bithumbPrice": 82.26
+      "upbitPrice": 82.6,
+      "bithumbPrice": 82.49
     },
     {
       "symbol": "OP",
@@ -1172,12 +1172,6 @@
       "bithumbPrice": 79.15
     },
     {
-      "symbol": "AIOZ",
-      "name": "AIOZ",
-      "upbitPrice": null,
-      "bithumbPrice": 77.77
-    },
-    {
       "symbol": "BSB",
       "name": "블록스트리트",
       "upbitPrice": 77.4,
@@ -1186,14 +1180,20 @@
     {
       "symbol": "DATA",
       "name": "데이터네트워크",
-      "upbitPrice": 77.2,
-      "bithumbPrice": 77.01
+      "upbitPrice": 77.1,
+      "bithumbPrice": 77
     },
     {
       "symbol": "KGEN",
       "name": "KGEN",
       "upbitPrice": null,
       "bithumbPrice": 76.91
+    },
+    {
+      "symbol": "AIOZ",
+      "name": "AIOZ",
+      "upbitPrice": null,
+      "bithumbPrice": 76.84
     },
     {
       "symbol": "ARKM",
@@ -1205,13 +1205,13 @@
       "symbol": "POL",
       "name": "폴리곤에코시스템토큰",
       "upbitPrice": 74.8,
-      "bithumbPrice": 74.96
+      "bithumbPrice": 75.1
     },
     {
       "symbol": "STRK",
       "name": "스타크넷",
       "upbitPrice": 74.4,
-      "bithumbPrice": 73.8
+      "bithumbPrice": 73.82
     },
     {
       "symbol": "BASED",
@@ -1222,14 +1222,14 @@
     {
       "symbol": "ZBT",
       "name": "제로베이스",
-      "upbitPrice": 73.9,
+      "upbitPrice": 74,
       "bithumbPrice": 73.2
     },
     {
       "symbol": "APE",
       "name": "APE",
       "upbitPrice": null,
-      "bithumbPrice": 73.61
+      "bithumbPrice": 73.07
     },
     {
       "symbol": "SAFE",
@@ -1240,14 +1240,14 @@
     {
       "symbol": "PRL",
       "name": "펄",
-      "upbitPrice": 72.8,
-      "bithumbPrice": 72.28
+      "upbitPrice": 72.7,
+      "bithumbPrice": 72.6
     },
     {
       "symbol": "A",
       "name": "볼타",
       "upbitPrice": 72.7,
-      "bithumbPrice": 72.69
+      "bithumbPrice": 72.76
     },
     {
       "symbol": "DYDX",
@@ -1264,13 +1264,13 @@
     {
       "symbol": "ONG",
       "name": "온톨로지가스",
-      "upbitPrice": 68.8,
-      "bithumbPrice": 68.61
+      "upbitPrice": 68.5,
+      "bithumbPrice": 68.5
     },
     {
       "symbol": "AVNT",
       "name": "베란타",
-      "upbitPrice": 67.8,
+      "upbitPrice": 67.6,
       "bithumbPrice": 67.86
     },
     {
@@ -1294,7 +1294,7 @@
     {
       "symbol": "ERA",
       "name": "칼데라",
-      "upbitPrice": 66.2,
+      "upbitPrice": 66,
       "bithumbPrice": 65.38
     },
     {
@@ -1306,20 +1306,32 @@
     {
       "symbol": "CASHCAT",
       "name": "캐시캣",
-      "upbitPrice": 64.4,
-      "bithumbPrice": 63.58
+      "upbitPrice": 64.3,
+      "bithumbPrice": 63.79
     },
     {
       "symbol": "DOGE",
       "name": "도지코인",
       "upbitPrice": 63.8,
-      "bithumbPrice": 63.83
+      "bithumbPrice": 63.8
+    },
+    {
+      "symbol": "SANC",
+      "name": "생텀",
+      "upbitPrice": 61.8,
+      "bithumbPrice": 61.8
     },
     {
       "symbol": "HBAR",
       "name": "헤데라",
       "upbitPrice": 61.7,
-      "bithumbPrice": 61.7
+      "bithumbPrice": 61.73
+    },
+    {
+      "symbol": "EDEN",
+      "name": "EDEN",
+      "upbitPrice": null,
+      "bithumbPrice": 61.64
     },
     {
       "symbol": "AT",
@@ -1328,28 +1340,16 @@
       "bithumbPrice": 61.35
     },
     {
-      "symbol": "EDEN",
-      "name": "EDEN",
-      "upbitPrice": null,
-      "bithumbPrice": 61.28
-    },
-    {
       "symbol": "STRN",
       "name": "STRN",
       "upbitPrice": null,
-      "bithumbPrice": 61.17
+      "bithumbPrice": 61.27
     },
     {
       "symbol": "MANA",
       "name": "디센트럴랜드",
-      "upbitPrice": 60.8,
+      "upbitPrice": 60.7,
       "bithumbPrice": 60.82
-    },
-    {
-      "symbol": "SANC",
-      "name": "생텀",
-      "upbitPrice": 60.1,
-      "bithumbPrice": 59.97
     },
     {
       "symbol": "SKY",
@@ -1361,7 +1361,7 @@
       "symbol": "BTR",
       "name": "BTR",
       "upbitPrice": null,
-      "bithumbPrice": 57.75
+      "bithumbPrice": 57.74
     },
     {
       "symbol": "KERNEL",
@@ -1384,7 +1384,7 @@
     {
       "symbol": "AWE",
       "name": "에이더블유이",
-      "upbitPrice": 56.2,
+      "upbitPrice": 56.1,
       "bithumbPrice": 55.96
     },
     {
@@ -1394,16 +1394,16 @@
       "bithumbPrice": 54.55
     },
     {
+      "symbol": "UP2",
+      "name": "슈퍼폼",
+      "upbitPrice": 54.4,
+      "bithumbPrice": null
+    },
+    {
       "symbol": "UP",
       "name": "UP",
       "upbitPrice": null,
-      "bithumbPrice": 53.81
-    },
-    {
-      "symbol": "UP2",
-      "name": "슈퍼폼",
-      "upbitPrice": 53.8,
-      "bithumbPrice": null
+      "bithumbPrice": 53.82
     },
     {
       "symbol": "ELF",
@@ -1432,8 +1432,8 @@
     {
       "symbol": "HOLO",
       "name": "홀로월드에이아이",
-      "upbitPrice": 52.1,
-      "bithumbPrice": 51.6
+      "upbitPrice": 52,
+      "bithumbPrice": 51.37
     },
     {
       "symbol": "MPLX",
@@ -1444,19 +1444,19 @@
     {
       "symbol": "PYTH",
       "name": "피스네트워크",
-      "upbitPrice": 50.9,
+      "upbitPrice": 50.7,
       "bithumbPrice": 51
     },
     {
       "symbol": "HYPER",
       "name": "하이퍼레인",
-      "upbitPrice": 50,
-      "bithumbPrice": 50.14
+      "upbitPrice": 49.7,
+      "bithumbPrice": 49.41
     },
     {
       "symbol": "WET",
       "name": "휴미디파이",
-      "upbitPrice": 49.5,
+      "upbitPrice": 49.3,
       "bithumbPrice": 48.88
     },
     {
@@ -1468,7 +1468,7 @@
     {
       "symbol": "QUID",
       "name": "스퀴드",
-      "upbitPrice": 48.1,
+      "upbitPrice": 47.9,
       "bithumbPrice": 47.51
     },
     {
@@ -1498,8 +1498,8 @@
     {
       "symbol": "NIL",
       "name": "닐리온",
-      "upbitPrice": 44.9,
-      "bithumbPrice": 44.41
+      "upbitPrice": 45,
+      "bithumbPrice": 44.42
     },
     {
       "symbol": "CRO",
@@ -1511,7 +1511,7 @@
       "symbol": "REQ",
       "name": "REQ",
       "upbitPrice": null,
-      "bithumbPrice": 42.36
+      "bithumbPrice": 42.41
     },
     {
       "symbol": "EDU",
@@ -1522,20 +1522,20 @@
     {
       "symbol": "FF",
       "name": "팔콘파이낸스",
-      "upbitPrice": 41.5,
-      "bithumbPrice": 41.54
+      "upbitPrice": 41.6,
+      "bithumbPrice": 41.51
     },
     {
       "symbol": "LA",
       "name": "라그랑주",
-      "upbitPrice": 40.8,
-      "bithumbPrice": 40.88
+      "upbitPrice": 41.1,
+      "bithumbPrice": 41
     },
     {
       "symbol": "ONT",
       "name": "온톨로지",
-      "upbitPrice": 40.2,
-      "bithumbPrice": 39.93
+      "upbitPrice": 40.3,
+      "bithumbPrice": 40.14
     },
     {
       "symbol": "KAVA",
@@ -1552,14 +1552,14 @@
     {
       "symbol": "CFX",
       "name": "콘플럭스",
-      "upbitPrice": 39.1,
+      "upbitPrice": 39.2,
       "bithumbPrice": 38.96
     },
     {
       "symbol": "PARTI",
       "name": "PARTI",
       "upbitPrice": null,
-      "bithumbPrice": 38.87
+      "bithumbPrice": 38.81
     },
     {
       "symbol": "ZAMA",
@@ -1570,14 +1570,20 @@
     {
       "symbol": "HIVE",
       "name": "하이브",
-      "upbitPrice": 37.8,
+      "upbitPrice": 37.7,
       "bithumbPrice": 37.74
     },
     {
       "symbol": "ME",
       "name": "매직에덴",
-      "upbitPrice": 37.5,
-      "bithumbPrice": 37.25
+      "upbitPrice": 37.7,
+      "bithumbPrice": 37.06
+    },
+    {
+      "symbol": "NEWT",
+      "name": "뉴턴프로토콜",
+      "upbitPrice": 37.4,
+      "bithumbPrice": 37.22
     },
     {
       "symbol": "MANTA",
@@ -1589,13 +1595,7 @@
       "symbol": "SAND",
       "name": "샌드박스",
       "upbitPrice": 37.2,
-      "bithumbPrice": 37.02
-    },
-    {
-      "symbol": "NEWT",
-      "name": "뉴턴프로토콜",
-      "upbitPrice": 37.1,
-      "bithumbPrice": 37.22
+      "bithumbPrice": 37.19
     },
     {
       "symbol": "SWAP",
@@ -1607,13 +1607,7 @@
       "symbol": "SENT",
       "name": "센티언트",
       "upbitPrice": 35.8,
-      "bithumbPrice": 35.49
-    },
-    {
-      "symbol": "MLK",
-      "name": "밀크",
-      "upbitPrice": 35.4,
-      "bithumbPrice": 34.83
+      "bithumbPrice": 35.48
     },
     {
       "symbol": "RON",
@@ -1624,8 +1618,14 @@
     {
       "symbol": "FLOCK",
       "name": "플록",
-      "upbitPrice": 35,
+      "upbitPrice": 35.1,
       "bithumbPrice": 34.47
+    },
+    {
+      "symbol": "MLK",
+      "name": "밀크",
+      "upbitPrice": 35.1,
+      "bithumbPrice": 34.83
     },
     {
       "symbol": "SHELL",
@@ -1642,8 +1642,8 @@
     {
       "symbol": "RITUAL",
       "name": "리추얼",
-      "upbitPrice": 34.2,
-      "bithumbPrice": 33.85
+      "upbitPrice": 34.1,
+      "bithumbPrice": 33.82
     },
     {
       "symbol": "MERL",
@@ -1666,8 +1666,8 @@
     {
       "symbol": "KAIA",
       "name": "카이아",
-      "upbitPrice": 33.2,
-      "bithumbPrice": 33.19
+      "upbitPrice": 33.1,
+      "bithumbPrice": 33.1
     },
     {
       "symbol": "SD",
@@ -1676,28 +1676,28 @@
       "bithumbPrice": 32.1
     },
     {
+      "symbol": "MOODENG",
+      "name": "무뎅",
+      "upbitPrice": 31.9,
+      "bithumbPrice": 31.9
+    },
+    {
       "symbol": "XPL",
       "name": "플라즈마",
-      "upbitPrice": 31.9,
-      "bithumbPrice": 31.52
+      "upbitPrice": 31.8,
+      "bithumbPrice": 31.47
     },
     {
       "symbol": "Q",
       "name": "Q",
       "upbitPrice": null,
-      "bithumbPrice": 31.85
+      "bithumbPrice": 31.79
     },
     {
       "symbol": "AXL",
       "name": "엑셀라",
       "upbitPrice": 31.7,
       "bithumbPrice": null
-    },
-    {
-      "symbol": "MOODENG",
-      "name": "무뎅",
-      "upbitPrice": 31.6,
-      "bithumbPrice": 31.9
     },
     {
       "symbol": "WAXL",
@@ -1708,8 +1708,14 @@
     {
       "symbol": "IOTA",
       "name": "아이오타",
-      "upbitPrice": 30.9,
+      "upbitPrice": 30.8,
       "bithumbPrice": 31.13
+    },
+    {
+      "symbol": "GEN",
+      "name": "GEN",
+      "upbitPrice": null,
+      "bithumbPrice": 30.39
     },
     {
       "symbol": "OSMO",
@@ -1724,12 +1730,6 @@
       "bithumbPrice": 30.17
     },
     {
-      "symbol": "GEN",
-      "name": "GEN",
-      "upbitPrice": null,
-      "bithumbPrice": 30.07
-    },
-    {
       "symbol": "FOLD",
       "name": "인터폴드",
       "upbitPrice": 29.9,
@@ -1738,14 +1738,14 @@
     {
       "symbol": "ZKP",
       "name": "지케이패스",
-      "upbitPrice": 29.9,
-      "bithumbPrice": 29.89
+      "upbitPrice": 29.8,
+      "bithumbPrice": 29.72
     },
     {
       "symbol": "POLYX",
       "name": "폴리매쉬",
-      "upbitPrice": 29.5,
-      "bithumbPrice": 29.06
+      "upbitPrice": 29.3,
+      "bithumbPrice": 29.01
     },
     {
       "symbol": "TREE",
@@ -1757,7 +1757,7 @@
       "symbol": "ZETA",
       "name": "제타체인",
       "upbitPrice": 29.1,
-      "bithumbPrice": 28.99
+      "bithumbPrice": 28.89
     },
     {
       "symbol": "WCT",
@@ -1774,7 +1774,7 @@
     {
       "symbol": "SLX",
       "name": "솔스티스",
-      "upbitPrice": 28.9,
+      "upbitPrice": 28.8,
       "bithumbPrice": 28.51
     },
     {
@@ -1787,19 +1787,19 @@
       "symbol": "CARV",
       "name": "카브",
       "upbitPrice": 26.5,
-      "bithumbPrice": 26.48
+      "bithumbPrice": 26.47
     },
     {
       "symbol": "CHIP",
       "name": "유에스디에이아이",
-      "upbitPrice": 26.1,
+      "upbitPrice": 26.2,
       "bithumbPrice": 25.93
     },
     {
       "symbol": "FIGHT",
       "name": "FIGHT",
       "upbitPrice": null,
-      "bithumbPrice": 25.69
+      "bithumbPrice": 25.59
     },
     {
       "symbol": "ID",
@@ -1877,19 +1877,19 @@
       "symbol": "MBX",
       "name": "MBX",
       "upbitPrice": null,
-      "bithumbPrice": 22.87
+      "bithumbPrice": 22.88
     },
     {
       "symbol": "GWEI",
       "name": "GWEI",
       "upbitPrice": null,
-      "bithumbPrice": 22.59
+      "bithumbPrice": 22.62
     },
     {
       "symbol": "PYR",
       "name": "PYR",
       "upbitPrice": null,
-      "bithumbPrice": 21.65
+      "bithumbPrice": 21.59
     },
     {
       "symbol": "CTSI",
@@ -1930,7 +1930,7 @@
     {
       "symbol": "PUFFER",
       "name": "퍼퍼",
-      "upbitPrice": 20.4,
+      "upbitPrice": 20.5,
       "bithumbPrice": 20.39
     },
     {
@@ -1973,7 +1973,7 @@
       "symbol": "BMT",
       "name": "버블맵스",
       "upbitPrice": 19.4,
-      "bithumbPrice": 19.3
+      "bithumbPrice": 19.18
     },
     {
       "symbol": "HAEDAL",
@@ -1984,8 +1984,8 @@
     {
       "symbol": "HOME",
       "name": "디파이앱",
-      "upbitPrice": 18.8,
-      "bithumbPrice": 18.54
+      "upbitPrice": 18.9,
+      "bithumbPrice": 18.61
     },
     {
       "symbol": "BFC",
@@ -2009,13 +2009,13 @@
       "symbol": "AEON",
       "name": "AEON",
       "upbitPrice": null,
-      "bithumbPrice": 17.38
+      "bithumbPrice": 17.48
     },
     {
       "symbol": "IRYS",
       "name": "아이리스",
-      "upbitPrice": 17.1,
-      "bithumbPrice": 17.15
+      "upbitPrice": 17.2,
+      "bithumbPrice": 17.17
     },
     {
       "symbol": "BIO",
@@ -2027,19 +2027,19 @@
       "symbol": "2Z",
       "name": "더블제로",
       "upbitPrice": 16.5,
-      "bithumbPrice": 16.37
+      "bithumbPrice": 16.36
+    },
+    {
+      "symbol": "STABLE",
+      "name": "스테이블",
+      "upbitPrice": 16,
+      "bithumbPrice": 15.75
     },
     {
       "symbol": "CLEAR",
       "name": "클리어풀",
       "upbitPrice": 15.8,
       "bithumbPrice": 15.93
-    },
-    {
-      "symbol": "STABLE",
-      "name": "스테이블",
-      "upbitPrice": 15.8,
-      "bithumbPrice": 15.75
     },
     {
       "symbol": "AI",
@@ -2051,13 +2051,13 @@
       "symbol": "XDP",
       "name": "XDP",
       "upbitPrice": null,
-      "bithumbPrice": 15.41
+      "bithumbPrice": 15.43
     },
     {
       "symbol": "CHR",
       "name": "CHR",
       "upbitPrice": null,
-      "bithumbPrice": 15.03
+      "bithumbPrice": 15.1
     },
     {
       "symbol": "BLESS",
@@ -2078,28 +2078,28 @@
       "bithumbPrice": 14.11
     },
     {
-      "symbol": "CVC",
-      "name": "시빅",
-      "upbitPrice": 13.7,
-      "bithumbPrice": 13.98
-    },
-    {
       "symbol": "SQD",
       "name": "SQD",
       "upbitPrice": null,
       "bithumbPrice": 13.61
     },
     {
+      "symbol": "CVC",
+      "name": "시빅",
+      "upbitPrice": 13.6,
+      "bithumbPrice": 13.98
+    },
+    {
       "symbol": "DEEP",
       "name": "딥북",
       "upbitPrice": 13,
-      "bithumbPrice": 12.72
+      "bithumbPrice": 12.76
     },
     {
       "symbol": "BOUNTY",
       "name": "체인바운티",
       "upbitPrice": 12.7,
-      "bithumbPrice": 12.44
+      "bithumbPrice": 12.46
     },
     {
       "symbol": "AVL",
@@ -2123,18 +2123,18 @@
       "symbol": "SKR",
       "name": "시커",
       "upbitPrice": 11.4,
-      "bithumbPrice": 11.2
+      "bithumbPrice": 11.26
     },
     {
       "symbol": "PLUME",
       "name": "플룸",
-      "upbitPrice": 11.1,
-      "bithumbPrice": 11.06
+      "upbitPrice": 11.2,
+      "bithumbPrice": 11.1
     },
     {
       "symbol": "AZTEC",
       "name": "아즈텍",
-      "upbitPrice": 10.9,
+      "upbitPrice": 10.8,
       "bithumbPrice": 10.91
     },
     {
@@ -2183,7 +2183,7 @@
       "symbol": "NCT",
       "name": "폴리스웜",
       "upbitPrice": 8.83,
-      "bithumbPrice": 8.837
+      "bithumbPrice": 8.821
     },
     {
       "symbol": "XAN",
@@ -2198,10 +2198,10 @@
       "bithumbPrice": 8.562
     },
     {
-      "symbol": "CHZ",
-      "name": "칠리즈",
+      "symbol": "WLFI",
+      "name": "월드리버티파이낸셜",
       "upbitPrice": 8.54,
-      "bithumbPrice": 8.44
+      "bithumbPrice": 8.439
     },
     {
       "symbol": "SXT",
@@ -2210,10 +2210,10 @@
       "bithumbPrice": 8.532
     },
     {
-      "symbol": "WLFI",
-      "name": "월드리버티파이낸셜",
-      "upbitPrice": 8.51,
-      "bithumbPrice": 8.441
+      "symbol": "CHZ",
+      "name": "칠리즈",
+      "upbitPrice": 8.53,
+      "bithumbPrice": 8.442
     },
     {
       "symbol": "GHX",
@@ -2236,19 +2236,19 @@
     {
       "symbol": "W",
       "name": "웜홀",
-      "upbitPrice": 8.01,
+      "upbitPrice": 8.03,
       "bithumbPrice": 7.963
     },
     {
       "symbol": "BOBA",
       "name": "BOBA",
       "upbitPrice": null,
-      "bithumbPrice": 7.796
+      "bithumbPrice": 7.795
     },
     {
       "symbol": "TFUEL",
       "name": "쎄타퓨엘",
-      "upbitPrice": 7.78,
+      "upbitPrice": 7.79,
       "bithumbPrice": 7.647
     },
     {
@@ -2260,14 +2260,14 @@
     {
       "symbol": "ORBS",
       "name": "오브스",
-      "upbitPrice": 7.46,
-      "bithumbPrice": 7.25
+      "upbitPrice": 7.4,
+      "bithumbPrice": 7.337
     },
     {
       "symbol": "HUMA",
       "name": "HUMA",
       "upbitPrice": null,
-      "bithumbPrice": 7.35
+      "bithumbPrice": 7.329
     },
     {
       "symbol": "COTI",
@@ -2284,7 +2284,7 @@
     {
       "symbol": "META",
       "name": "메타디움",
-      "upbitPrice": 7.09,
+      "upbitPrice": 7.1,
       "bithumbPrice": 7.012
     },
     {
@@ -2302,20 +2302,20 @@
     {
       "symbol": "FCT2",
       "name": "피르마체인",
-      "upbitPrice": 6.52,
-      "bithumbPrice": 6.411
+      "upbitPrice": 6.47,
+      "bithumbPrice": 6.378
     },
     {
       "symbol": "BABY",
       "name": "바빌론",
-      "upbitPrice": 6.38,
-      "bithumbPrice": 6.35
+      "upbitPrice": 6.41,
+      "bithumbPrice": 6.357
     },
     {
       "symbol": "BIGTIME",
       "name": "빅타임",
-      "upbitPrice": 5.95,
-      "bithumbPrice": 5.883
+      "upbitPrice": 5.97,
+      "bithumbPrice": 5.911
     },
     {
       "symbol": "XTER",
@@ -2332,25 +2332,25 @@
     {
       "symbol": "SAHARA",
       "name": "사하라에이아이",
-      "upbitPrice": 5.83,
-      "bithumbPrice": 5.784
+      "upbitPrice": 5.85,
+      "bithumbPrice": 5.805
     },
     {
       "symbol": "POKT",
       "name": "포켓네트워크",
-      "upbitPrice": 5.76,
-      "bithumbPrice": 5.708
+      "upbitPrice": 5.77,
+      "bithumbPrice": 5.709
     },
     {
       "symbol": "GMT",
       "name": "스테픈",
-      "upbitPrice": 5.7,
+      "upbitPrice": 5.73,
       "bithumbPrice": 5.618
     },
     {
       "symbol": "CP",
       "name": "클러스터프로토콜",
-      "upbitPrice": 5.69,
+      "upbitPrice": 5.7,
       "bithumbPrice": 5.68
     },
     {
@@ -2369,12 +2369,12 @@
       "symbol": "FLR",
       "name": "FLR",
       "upbitPrice": null,
-      "bithumbPrice": 5.215
+      "bithumbPrice": 5.201
     },
     {
       "symbol": "MOVE",
       "name": "무브먼트",
-      "upbitPrice": 5.21,
+      "upbitPrice": 5.2,
       "bithumbPrice": 5.117
     },
     {
@@ -2387,7 +2387,7 @@
       "symbol": "BLUE",
       "name": "BLUE",
       "upbitPrice": null,
-      "bithumbPrice": 5.155
+      "bithumbPrice": 5.145
     },
     {
       "symbol": "ALT",
@@ -2410,8 +2410,8 @@
     {
       "symbol": "PUMP",
       "name": "펌프펀",
-      "upbitPrice": 4.72,
-      "bithumbPrice": 4.681
+      "upbitPrice": 4.73,
+      "bithumbPrice": 4.69
     },
     {
       "symbol": "BEAM",
@@ -2435,19 +2435,19 @@
       "symbol": "BILL",
       "name": "BILL",
       "upbitPrice": null,
-      "bithumbPrice": 4.514
+      "bithumbPrice": 4.548
     },
     {
       "symbol": "T",
       "name": "쓰레스홀드",
-      "upbitPrice": 4.5,
+      "upbitPrice": 4.51,
       "bithumbPrice": 4.443
     },
     {
       "symbol": "PENGU",
       "name": "펏지펭귄",
       "upbitPrice": 4.27,
-      "bithumbPrice": 4.268
+      "bithumbPrice": 4.272
     },
     {
       "symbol": "BB",
@@ -2488,13 +2488,13 @@
     {
       "symbol": "XCN",
       "name": "오닉스코인",
-      "upbitPrice": 3.63,
+      "upbitPrice": 3.64,
       "bithumbPrice": 3.618
     },
     {
       "symbol": "ATH",
       "name": "에이셔",
-      "upbitPrice": 3.48,
+      "upbitPrice": 3.47,
       "bithumbPrice": 3.479
     },
     {
@@ -2530,14 +2530,14 @@
     {
       "symbol": "G",
       "name": "그래비티",
-      "upbitPrice": 3.21,
+      "upbitPrice": 3.22,
       "bithumbPrice": 3.219
     },
     {
       "symbol": "HPP",
       "name": "HPP",
       "upbitPrice": null,
-      "bithumbPrice": 3.146
+      "bithumbPrice": 3.184
     },
     {
       "symbol": "HFT",
@@ -2573,7 +2573,7 @@
       "symbol": "US",
       "name": "US",
       "upbitPrice": null,
-      "bithumbPrice": 2.79
+      "bithumbPrice": 2.798
     },
     {
       "symbol": "HEMI",
@@ -2585,7 +2585,7 @@
       "symbol": "MEV",
       "name": "MEV",
       "upbitPrice": null,
-      "bithumbPrice": 2.698
+      "bithumbPrice": 2.707
     },
     {
       "symbol": "XYO",
@@ -2639,7 +2639,7 @@
       "symbol": "LINEA",
       "name": "리네아",
       "upbitPrice": 2.2,
-      "bithumbPrice": 2.18
+      "bithumbPrice": 2.174
     },
     {
       "symbol": "CELR",
@@ -2660,28 +2660,34 @@
       "bithumbPrice": 1.946
     },
     {
-      "symbol": "CSPR",
-      "name": "CSPR",
-      "upbitPrice": null,
-      "bithumbPrice": 1.786
-    },
-    {
       "symbol": "XPR",
       "name": "XPR",
       "upbitPrice": null,
-      "bithumbPrice": 1.769
+      "bithumbPrice": 1.783
+    },
+    {
+      "symbol": "CSPR",
+      "name": "CSPR",
+      "upbitPrice": null,
+      "bithumbPrice": 1.779
     },
     {
       "symbol": "CKB",
       "name": "너보스",
-      "upbitPrice": 1.6,
-      "bithumbPrice": 1.597
+      "upbitPrice": 1.61,
+      "bithumbPrice": 1.603
     },
     {
       "symbol": "AVAIL",
       "name": "AVAIL",
       "upbitPrice": null,
-      "bithumbPrice": 1.579
+      "bithumbPrice": 1.596
+    },
+    {
+      "symbol": "A8",
+      "name": "A8",
+      "upbitPrice": null,
+      "bithumbPrice": 1.565
     },
     {
       "symbol": "MED",
@@ -2690,16 +2696,10 @@
       "bithumbPrice": 1.555
     },
     {
-      "symbol": "A8",
-      "name": "A8",
-      "upbitPrice": null,
-      "bithumbPrice": 1.558
-    },
-    {
       "symbol": "EL",
       "name": "EL",
       "upbitPrice": null,
-      "bithumbPrice": 1.411
+      "bithumbPrice": 1.416
     },
     {
       "symbol": "BOB",
@@ -2782,8 +2782,8 @@
     {
       "symbol": "AHT",
       "name": "아하토큰",
-      "upbitPrice": 0.68,
-      "bithumbPrice": 1.045
+      "upbitPrice": 0.677,
+      "bithumbPrice": 1.046
     },
     {
       "symbol": "MBL",
@@ -2824,8 +2824,8 @@
     {
       "symbol": "VTHO",
       "name": "비토르토큰",
-      "upbitPrice": 0.503,
-      "bithumbPrice": 0.502
+      "upbitPrice": 0.504,
+      "bithumbPrice": 0.5021
     },
     {
       "symbol": "MEME2",
@@ -2834,16 +2834,16 @@
       "bithumbPrice": null
     },
     {
-      "symbol": "MEME",
-      "name": "MEME",
-      "upbitPrice": null,
-      "bithumbPrice": 0.5022
-    },
-    {
       "symbol": "PYBOBO",
       "name": "PYBOBO",
       "upbitPrice": null,
-      "bithumbPrice": 0.5011
+      "bithumbPrice": 0.5018
+    },
+    {
+      "symbol": "MEME",
+      "name": "MEME",
+      "upbitPrice": null,
+      "bithumbPrice": 0.5004
     },
     {
       "symbol": "OBSR",
@@ -2854,14 +2854,14 @@
     {
       "symbol": "B3",
       "name": "비쓰리",
-      "upbitPrice": 0.486,
-      "bithumbPrice": 0.4787
+      "upbitPrice": 0.485,
+      "bithumbPrice": 0.4786
     },
     {
       "symbol": "MAPO",
       "name": "MAPO",
       "upbitPrice": null,
-      "bithumbPrice": 0.4004
+      "bithumbPrice": 0.3998
     },
     {
       "symbol": "NOT",
@@ -2873,7 +2873,7 @@
       "symbol": "MEW",
       "name": "캣인어독스월드",
       "upbitPrice": 0.359,
-      "bithumbPrice": 0.3558
+      "bithumbPrice": 0.3545
     },
     {
       "symbol": "ADP",
@@ -2897,13 +2897,13 @@
       "symbol": "AMO",
       "name": "AMO",
       "upbitPrice": null,
-      "bithumbPrice": 0.2775
+      "bithumbPrice": 0.2774
     },
     {
       "symbol": "COS",
       "name": "COS",
       "upbitPrice": null,
-      "bithumbPrice": 0.2087
+      "bithumbPrice": 0.2089
     },
     {
       "symbol": "EPT",
@@ -2945,7 +2945,7 @@
       "symbol": "XEC",
       "name": "이캐시",
       "upbitPrice": 0.00603,
-      "bithumbPrice": 0.006
+      "bithumbPrice": 0.0059
     },
     {
       "symbol": "PEPE",
@@ -2956,7 +2956,7 @@
     {
       "symbol": "SHIB",
       "name": "시바이누",
-      "upbitPrice": 0.00414,
+      "upbitPrice": 0.00415,
       "bithumbPrice": 0.0042
     },
     {
@@ -2974,7 +2974,7 @@
     {
       "symbol": "BTT",
       "name": "비트토렌트",
-      "upbitPrice": 0.000531,
+      "upbitPrice": 0.000527,
       "bithumbPrice": 0.0005
     },
     {
